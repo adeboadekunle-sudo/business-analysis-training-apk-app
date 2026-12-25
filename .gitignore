@@ -1,0 +1,26 @@
+# Signing keys and secrets: never commit
+*.keystore
+*.jks
+*.p12
+*.pem
+*.mobileprovision
+.env
+.env.*
+
+# Build output
+/build/
+/dist/
+*.apk
+*.apk.idsig
+*.aab
+*.ipa
+
+# Xcode user and build data
+ios/**/xcuserdata/
+ios/**/DerivedData/
+*.xcuserstate
+
+# Tools and OS files
+__pycache__/
+node_modules/
+.DS_Store

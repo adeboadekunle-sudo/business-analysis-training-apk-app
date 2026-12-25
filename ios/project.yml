@@ -1,0 +1,29 @@
+# Optional: regenerate the Xcode project with XcodeGen (brew install xcodegen; cd ios; xcodegen)
+name: BusinessAnalysisAcademy
+options:
+  deploymentTarget:
+    iOS: "15.0"
+  developmentLanguage: en-GB
+targets:
+  BusinessAnalysisAcademy:
+    type: application
+    platform: iOS
+    sources:
+      - path: BusinessAnalysisAcademy
+      - path: ../assets/www
+        name: www
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        INFOPLIST_FILE: BusinessAnalysisAcademy/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        PRODUCT_BUNDLE_IDENTIFIER: com.batraining.app
+        PRODUCT_NAME: BusinessAnalysisAcademy
+        MARKETING_VERSION: "3.2"
+        CURRENT_PROJECT_VERSION: "10"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
